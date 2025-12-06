@@ -1,0 +1,13 @@
+import random
+
+def generate_random_sequence(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+def calculate_average(numbers):
+    return sum(numbers) / len(numbers)
+
+sequence = generate_random_sequence(10)
+average = calculate_average(sequence)
+
+print("Random sequence:", sequence)
+print("Average:", average)
